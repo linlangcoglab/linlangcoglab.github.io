@@ -31,4 +31,17 @@ Ph.D. Student in East Asian Linguistics
 Ph.D. Student in Linguistics and Central Eurasian Studies  
 
 Lucy Deetz  
-Fourth-year Undergraduate Student in Linguistics
+Fourth-year Undergraduate Student in Linguistics  
+
+**Reading Group Members**  
+Anwei Yu  
+Ph.D. Student in East Asian Linguistics  
+
+Irene Huang  
+Ph.D. Student in Chinese Linguistics  
+
+Öykü Dönmez  
+Ph.D. Student in Linguistics and Central Eurasian Studies  
+
+Ruby Zhang  
+Ph.D. Student in Second Language Studies  
