@@ -46,6 +46,6 @@ Ph.D. Student in Linguistics and Central Eurasian Studies
 Ruby Zhang  
 Ph.D. Student in Second Language Studies  
 
-![ARN Reading Group Meeting](images/ARN Reading Group.jpg)
+![ARN Reading Group Meeting](images/ARN%20Reading%20Group.jpg)
 
 *Reading group meeting*
