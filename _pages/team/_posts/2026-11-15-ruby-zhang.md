@@ -1,7 +1,7 @@
 ---
 layout: member
 category: student
-title: Ruby Zhang
+title: Ruby Zhang 张红玉
 image: Ruby.jpg
 role: PhD Student
 permalink: 'team/ruby-zhang'
