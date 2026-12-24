@@ -1,7 +1,7 @@
 ---
 layout: member
 category: director
-title: Charles Lin
+title: Charles Lin 林千哲
 image: Lin.png
 role: Lab Director and Professor of Chinese Linguistics and Cognitive Science
 permalink: 'team/charleslin'
