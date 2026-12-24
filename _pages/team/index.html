@@ -37,6 +37,10 @@ permalink: /team/
                     {% if member.social.linkedin or member.social.website %} | {% endif %}
                     <a href="{{ member.social.orcid }}" target="_blank" rel="noopener noreferrer">ORCID</a>
                     {% endif %}
+                    {% if member.social.profile %}
+                    {% if member.social.linkedin or member.social.website or member.social.orcid %} | {% endif %}
+                    <a href="{{ member.social.profile }}" target="_blank" rel="noopener noreferrer">Faculty Webpage</a>
+                    {% endif %}
                 </p>
                 {% endif %}
             </div>
