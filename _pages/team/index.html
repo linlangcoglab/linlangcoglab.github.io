@@ -24,7 +24,7 @@ permalink: /team/
             <div class="card-body">
                 <h4 class="card-title">{{ member.title }}</h4>
                 <p class="card-text">{{ member.role }}</p>
-                {% if member.social.linkedin or member.social.website or member.social.orcid %}
+                {% if member.social.linkedin or member.social.website or member.social.orcid or member.social.profile %}
                 <p class="card-text">
                     {% if member.social.linkedin %}
                     <a href="{{ member.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
