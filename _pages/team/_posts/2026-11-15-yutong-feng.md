@@ -1,7 +1,7 @@
 ---
 layout: member
 category: student
-title: Yutong Feng
+title: Yutong Feng 冯语彤
 image: Yutong.jpg
 role: PhD Student
 permalink: 'team/yutong-feng'
